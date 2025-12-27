@@ -1,0 +1,18 @@
+{
+  "name": "playwright-project",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "lint": "eslint . --ext .js",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.0",
+    "eslint": "^8.40.0",
+    "prettier": "^2.8.8",
+    "eslint-config-prettier": "^8.8.0"
+  }
+}
